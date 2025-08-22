@@ -1,0 +1,12 @@
+.box{
+    border: 2px solid tomato;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.single-box{
+    border: 3px solid palegoldenrod;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+}
